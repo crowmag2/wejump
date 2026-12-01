@@ -694,3 +694,8 @@
 2026-11-30,2026-11-30,KOSPI,180,300,0.0,20,Bear (Safe),0,0,1.0,KIWOOM 단기자금,19.87,-24.66,0.99,3.9
 2026-11-30,2026-11-30,Global_Trinity_EqWeight,Mix,Mix,Mix,DownVol,Diversified (3 Asset),0.34,0.33,0.33,Mix,16.37,-18.22,1.29,14.8
 2026-11-30,2026-11-30,Global_Trinity_RelMom,6M_Mom,Top1+Abs,Monthly,DownVol,Selected: SNP,0,0,0,Dynamic,25.25,-26.61,1.28,9.9
+2026-12-01,2026-12-01,SNP,280,240,0.2,20,Bear (Safe),0,0,1.0,SHY (US Bond),12.88,-21.7,0.93,6.0
+2026-12-01,2026-12-01,Nasdaq,100,170,0.0,25,Bear (Safe),0,0,1.0,SHY (US Bond),19.75,-22.83,1.11,5.1
+2026-12-01,2026-12-01,KOSPI,180,290,0.0,20,Bear (Safe),0,0,1.0,KIWOOM 단기자금,19.61,-24.66,0.98,4.1
+2026-12-01,2026-12-01,Global_Trinity_EqWeight,Mix,Mix,Mix,DownVol,Diversified (3 Asset),0.34,0.33,0.33,Mix,16.39,-18.24,1.29,15.1
+2026-12-01,2026-12-01,Global_Trinity_RelMom,6M_Mom,Top1+Abs,Monthly,DownVol,Selected: CASH,0,0,0,Dynamic,25.18,-26.51,1.28,10.5
